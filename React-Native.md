@@ -13,4 +13,4 @@ If debugging with real device:
 **Step 5:** Check device with **adb devices**     
 **Step 6:** **adb reverse tcp:8081 tcp:8081**     
 **Step 7:** run server by **react-native start       
-**Step 8:** **react-native run-android **      
+**Step 8:** **react-native run-android**      
