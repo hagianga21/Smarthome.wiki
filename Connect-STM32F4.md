@@ -1,0 +1,7 @@
+USART1: PB6-PB7 + PB5 for RS485   
+USART2: PD5-PD6 for NodeMCU    
+USART3: PD8-PD9 for GSM     
+USART4: PC10-PC11 for Bluetooth     
+I2C with DMA: PB8-PB9 for DS3231     
+LCD: PE0-PE1-PE2-PE3-PE4-PE5     
+4 button: PD0-PD1-PC2-PD3     
