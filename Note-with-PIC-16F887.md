@@ -1,0 +1,2 @@
+TRISD.B5 = 0;
+PORTD.RD5 =0;
